@@ -157,9 +157,11 @@ This 'hydro' root floating about implies Traveller doesn't acknowledge the exist
 
 Here's the confirmation that there are alien species, which not only is the word 'alien' itself human-centric (presumably, it's centric on at least one species), but means that all my accusations of human-centrism from before were justified. So I'm sinning all the human-centric stuff double now. +8 (40)
 
-### Total Sin Tally: 40
-### Sentence: Schrodinger's Magnetic Field
-### (The atmosphere's stability is more important than a cat in a box)
+And now we reach the point where it devolves into political crap that has nothing to do with the actual planet, so I'm ending it here.
 
-### Bonus Sentence #2 (since I couldn't decide which one to use): Human-centrism
+### Total Sin Tally: 40
+### Sentence: **Schrodinger's Magnetic Field**
+### (We've got bigger things to worry about)
+
+### Bonus Sentence #2 since I couldn't decide which one to use: **Human-centrism**
 ### (Fuck you if you're from Europa)
