@@ -162,6 +162,3 @@ And now we reach the point where it devolves into political crap that has nothin
 ### Total Sin Tally: 40
 ### Sentence: **Schrodinger's Magnetic Field**
 ### (We've got bigger things to worry about)
-
-### Bonus Sentence #2 since I couldn't decide which one to use: **Human-centrism**
-### (Fuck you if you're from Europa)
