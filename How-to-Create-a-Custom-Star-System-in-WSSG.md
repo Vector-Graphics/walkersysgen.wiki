@@ -47,9 +47,9 @@ These vary between planets and describe the planet itself (like its radius, mass
 Each planet has a numerical ID, which should count up from zero with each planet. In a system, planets are ordered like so:
 
 1. Euplanets and dwarf planets
-- Euplanets and dwarf planet belts are listed off by distance from the star, with each belt's dwarf planets grouped together.
+- In any order, as long as dwarf planets in the same belt are together
 2. Satellite planets
-- Each satellite planet system is grouped together, and the systems are listed off by distance from the star, with dwarf planet moon systems within the same belt being in any order.
+- In any order, as long as satellite planets orbiting the same parent body are together
 
 ### Parent Star(s)
 
