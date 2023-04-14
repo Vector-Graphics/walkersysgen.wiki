@@ -61,7 +61,7 @@ If this planet orbits another planet, this is the ID of the parent body planet, 
 
 ### Orbit
 
-This is the orbit that the planet is in. Discrete orbital zones are used to simplify the addition of belts to the system and to make planet spacing more realistic. Orbits 5 to 10 represent the aquatic goldilocks zone, the orbital region around a main sequence (e.g. not a white dwarf) star that liquid water can exist on the surface in given Earth's atmospheric conditions. Valid orbits range from 0 to 41.
+This is the orbit that the planet is in. Discrete orbital zones are used to simplify the addition of belts to the system and to make planet spacing more realistic. Valid orbits range from 0 to 41. Orbits 5 to 10 represent the aquatic goldilocks zone, the orbital region around a main sequence (e.g. not a white dwarf) star that liquid water can exist on the surface in given Earth's atmospheric conditions.
 Since people apparently care about that, even though not every planet has Earth's atmospheric conditions. 
 
 ### Distance
