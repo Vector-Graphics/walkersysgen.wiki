@@ -38,6 +38,10 @@ By default, any stars that don't exist in the system are named 'bepis' (as a pla
 
 The age of the system. By default, this is a random value around up to 10 billion years old. F-type stars last about 8 billion years, A-type stars about 3 billion, and B-type stars on the scale of hundreds of millions. 
 
+### Luminosities (primary, close companion, distant companion)
+
+The luminosities of each star in the system in solar luminosity. These determine the distances of the planets. White dwarfs should have the luminosity that they would have as a main sequence star.
+
 ## Planetary properties
 
 These vary between planets and describe the planet itself (like its radius, mass, etc)
@@ -96,13 +100,13 @@ A planet's density in relation to Earth density. A density of 1.0 is typical of 
 
 The thickness of the planet's atmosphere. There are 7 atmosphere thickness classes: no atmosphere (0); very thin, tenuous atmosphere (1); moderately thin atmosphere (2); somewhat thin atmosphere (3); medium atmosphere (4); thick atmosphere (5); very thick, dense atmosphere (6).
 
-### Atmosphere Base Gas
+### Primary Atmospheric Gas
 
 There are two possible base gas types for an atmosphere, based on the two base gases observed in the Solar System: nitrogen, the more common of the two, and carbon dioxide, which is rarer, but causes very strong greenhouse effects.
 
 ### Oxygen
 
-This controls whether there is oxygen in the atmosphere, which is usually caused by photosynthetic organisms. For whatever reason, the 'true' value for this variable is 2, rather than 1; 1 will not work. This will be fixed in 2.0.0.
+This controls whether there is oxygen in the atmosphere, which is usually caused by photosynthetic organisms. 
 
 ### Liquid
 
@@ -116,7 +120,7 @@ This is how much the planet is warmed by the atmosphere, and is usually caused b
 
 This is how greenhouse effect interacts with base temperature to produce the temperature proper of the planet. Base temperature is determined by the planet's orbit.
 
-### Temperature
+### Proper Temperature
 
 The planet's average surface temperature, after application of greenhouse effect. Ranges from 0 (frigid) to 9 (temperate) to 18 (torrid).
 
@@ -140,7 +144,7 @@ The index of a satellite in a moon system, starting at 0 for the first moon. Thi
 
 1 indicates the presence of rings. Terrestrial euplanets sometimes have rings, dwarf planets often have rings, and gas giants always have rings.
 
-### Civ
+### Civilization
 
 1 indicates that a planet is the homeworld of a civilization (like Earth).
 
@@ -152,17 +156,17 @@ The planet's name, which can be any string, like the star names.
 
 If the planet is a dwarf planet, this is how many dwarf planets are in the belt it belongs to, and is necessary for displaying belts correctly. Otherwise this value is -1.
 
-### Base Temp
+### Base Temperature
 
 The base temperature of the planet, without the greenhouse effect. This and the greenhouse effect determine the temperature proper. Base temperature is derived from the planet's orbit according to this table.
 
 ![image](https://user-images.githubusercontent.com/62966659/231640336-aba8519a-11b9-43b2-a0e8-e1f7202ca3c0.png)
 
-### Display Seed
+### Visual Style
 
 Which of 6 different image variations to use for the planet, from 0 to 5.
 
-### Geoactive
+### Geologically Active
 
 Whether the planet is geologically active. 1 for yes, 0 for no.
 
@@ -215,9 +219,9 @@ Whether the planet is geologically active. 1 for yes, 0 for no.
 | -1           | jovian  |
 
 
-`atmosphere base gas`:
+`primary atmospheric gas`:
 
-|`atmosphere base gas`      | Meaning     |
+|`primary atmospheric gas`      | Meaning     |
 | ----------- | ----------- |
 | -1           | jovian  |
 | 0           | no atmosphere  |
@@ -235,9 +239,9 @@ Whether the planet is geologically active. 1 for yes, 0 for no.
 | 4           | nitrogen |
 
 
-`temperature`:
+`proper temperature`:
 
-|`temperature`      | Meaning     |
+|`proper temperature`      | Meaning     |
 | ----------- | ----------- |
 | 0           | 50K|
 | 1           | 70K|
