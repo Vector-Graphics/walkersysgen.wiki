@@ -101,8 +101,8 @@ Also, human-centrism! +1 (24)
 
 I'm going to assume based on 'collective' that this refers to an C4 hivemind. In that case, why are said collectives the ONLY presence of AI in the setting? We might as well have sentient AIs right now and yet this doesn't include them other than this TWO PERCENT CHANCE scenario. +1 (25)
 
-```High gravity - The planet has an above-average mass for its size.
-Low gravity - the planet has a below-average mass for its size.```
+```High gravity - The planet has an above-average mass for its size```
+```Low gravity - the planet has a below-average mass for its size.```
 
 Oh right, you forgot to include fricking DORD in this planet generator and had to hack it back in in THIS section! +1 (26) 
 
