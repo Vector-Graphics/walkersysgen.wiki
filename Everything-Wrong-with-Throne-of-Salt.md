@@ -180,8 +180,10 @@ OK, we're sure of that, in this case why does this human civ have all this advan
 
 
 
-Total Sin Tally: 43
-Sentence: DMZ
-(Duncan-Mortensen-Zakai Equation)
+### Total Sin Tally: 43
+
+### Sentence: DMZ
+
+### (Duncan-Mortensen-Zakai Equation)
 
 
