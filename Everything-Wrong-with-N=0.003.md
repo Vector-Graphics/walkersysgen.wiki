@@ -1,5 +1,7 @@
 N=0.003 is my codename for https://errantcanadian.itch.io/realistic-star-system-generator. 
 
+# Note: I have recently been informed this generator is satirical! Consider this post as me playing along.
+
 # Filling Out The N=0.003 Drake Equation
 
 To do this, we will pin LR* at 240 billion, as the job of L and R* is already done by other factors, so we really just need an n* (which is the number of stars in the galaxy, at 240 billion).
