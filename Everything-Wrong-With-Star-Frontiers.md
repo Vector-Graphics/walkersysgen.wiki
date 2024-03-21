@@ -1,3 +1,5 @@
+Or more specifically, the Star Frontiers planet generator, which is at https://starfrontiers.us/files/RefereeToolKit-StarSystemGeneration.pdf .
+
 
 `FTL Drive – Faster‐Than‐Light engine that propels ships at incredible
 speeds, anywhere from 0.5 LY per day and higher. Few ships have
