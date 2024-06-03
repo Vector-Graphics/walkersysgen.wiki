@@ -1,5 +1,5 @@
 So I kind of have a unique connection to BattleTech, as I know some of the people behind the Battletech videogame published by Paradox. 
-Regardless, the Battletech videogame is not the original Battletech board game, which this generator is for, so let's get straight into it.
+Regardless, the Battletech videogame is not the original Battletech tabletop game, which this generator is for, so let's get straight into it.
 
 ![image](https://github.com/Vector-Graphics/walkersysgen/assets/62966659/d1ba57fc-5341-417c-a818-1abf5a90b78a)
 
