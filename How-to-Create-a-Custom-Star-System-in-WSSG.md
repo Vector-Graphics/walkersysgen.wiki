@@ -82,7 +82,7 @@ This is the MASS of the planet, not the radius or volume. This represents the pl
 
 ### Type
 
-A planet's "type" refers to its classification as a euplanet (0), dwarf planet (1), moon of a dwarf planet (2), moon of a small euplanet (3), moon of a medium euplanet (4), or moon of a large euplanet (5). There is no functional difference between 3, 4, and 5 in the way they are loaded, the distinction is purely internal and used to generate sizes when generating a new system.
+A planet's "type" refers to its classification as a major planet (0), dwarf planet (1), moon of a dwarf planet (2), moon of a small major planet (3), moon of a medium  major planet (4), or moon of a large major planet (5). There is no functional difference between 3, 4, and 5 in the way they are loaded, the distinction is purely internal and used to generate sizes when generating a new system.
 
 ### Size index
 
@@ -142,7 +142,7 @@ The index of a satellite in a moon system, starting at 0 for the first moon. Thi
 
 ### Rings
 
-1 indicates the presence of rings. Terrestrial euplanets sometimes have rings, dwarf planets often have rings, and gas giants always have rings.
+1 indicates the presence of rings. Terrestrial planets sometimes have rings, dwarf planets often have rings, and gas giants always have rings.
 
 ### Civilization
 
