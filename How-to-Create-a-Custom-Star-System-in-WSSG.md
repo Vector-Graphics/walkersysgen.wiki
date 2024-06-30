@@ -50,7 +50,7 @@ These vary between planets and describe the planet itself (like its radius, mass
 
 Each planet has a numerical ID, which should count up from zero with each planet. In a system, planets are ordered like so:
 
-1. Euplanets and dwarf planets
+1. Major planets and dwarf planets
 - In any order, as long as dwarf planets in the same belt are together
 2. Satellite planets
 - In any order, as long as satellite planets orbiting the same parent body are together
